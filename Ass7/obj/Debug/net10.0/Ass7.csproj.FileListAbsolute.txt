@@ -1,0 +1,16 @@
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass7\Ass7\bin\Debug\net10.0\Ass7.exe
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass7\Ass7\bin\Debug\net10.0\Ass7.deps.json
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass7\Ass7\bin\Debug\net10.0\Ass7.runtimeconfig.json
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass7\Ass7\bin\Debug\net10.0\Ass7.runtimeconfig.dev.json
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass7\Ass7\bin\Debug\net10.0\Ass7.dll
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass7\Ass7\bin\Debug\net10.0\Ass7.pdb
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass7\Ass7\obj\Debug\net10.0\Ass7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass7\Ass7\obj\Debug\net10.0\Ass7.AssemblyInfoInputs.cache
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass7\Ass7\obj\Debug\net10.0\Ass7.AssemblyInfo.cs
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass7\Ass7\obj\Debug\net10.0\Ass7.csproj.CoreCompileInputs.cache
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass7\Ass7\obj\Debug\net10.0\Ass7.dll
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass7\Ass7\obj\Debug\net10.0\refint\Ass7.dll
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass7\Ass7\obj\Debug\net10.0\Ass7.pdb
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass7\Ass7\obj\Debug\net10.0\Ass7.genruntimeconfig.cache
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass7\Ass7\obj\Debug\net10.0\ref\Ass7.dll
+C:\Users\MEDIA PRO\Downloads\Assignments\Ass7\Ass7\obj\Debug\net10.0\Ass7.csproj.Up2Date
